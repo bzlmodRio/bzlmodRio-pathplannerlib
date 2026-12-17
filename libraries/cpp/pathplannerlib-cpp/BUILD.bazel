@@ -12,6 +12,9 @@ cc_library(
     visibility = ["//visibility:public"],
     deps = [
         "@bzlmodrio-allwpilib//libraries/cpp/commandsv2:shared",
+        "@bzlmodrio-allwpilib//libraries/cpp/drivers:shared",
+        "@bzlmodrio-allwpilib//libraries/cpp/fields:shared",
+        "@bzlmodrio-allwpilib//libraries/cpp/mrclib:shared",
         "@bzlmodrio-allwpilib//libraries/cpp/wpilibc:shared",
         "@bzlmodrio-pathplannerlib//private/cpp/PathplannerLib-cpp:shared",
     ],

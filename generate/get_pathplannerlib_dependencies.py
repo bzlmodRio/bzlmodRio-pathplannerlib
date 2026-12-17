@@ -49,6 +49,9 @@ def get_pathplannerlib_dependencies(
             "PathplannerLib-cpp",
             "commandsv2-cpp",
             "wpilibc-cpp",
+            "drivers-cpp",
+            "fields-cpp",
+            "mrclib-cpp",
         ],
         platform_deps={},
         jni_deps={
