@@ -5,6 +5,7 @@ java_import(
     jars = ["@com_pathplanner_lib_pathplannerlib_java//jar:file"],
     visibility = ["//visibility:public"],
     deps = [
+        "@bzlmodrio-allwpilib//libraries/java/commandsv2",
         "@bzlmodrio-allwpilib//libraries/java/wpilibj",
     ],
 )
