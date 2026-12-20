@@ -52,9 +52,7 @@ def __setup_bzlmodrio_pathplannerlib_cpp_dependencies(mctx):
         build_file = "@bzlmodrio-pathplannerlib//private/cpp/PathplannerLib-cpp:shared.BUILD.bazel",
         patch_cmds = [
             "install_name_tool -id @rpath/libPathplannerLib.dylib osx/universal/shared/libPathplannerLib.dylib",
-            "install_name_tool -change libcameraserver.dylib @rpath/libcameraserver.dylib osx/universal/shared/libPathplannerLib.dylib",
             "install_name_tool -change libcommandsv2.dylib @rpath/libcommandsv2.dylib osx/universal/shared/libPathplannerLib.dylib",
-            "install_name_tool -change libcscore.dylib @rpath/libcscore.dylib osx/universal/shared/libPathplannerLib.dylib",
             "install_name_tool -change libdatalog.dylib @rpath/libdatalog.dylib osx/universal/shared/libPathplannerLib.dylib",
             "install_name_tool -change libntcore.dylib @rpath/libntcore.dylib osx/universal/shared/libPathplannerLib.dylib",
             "install_name_tool -change libtelemetry.dylib @rpath/libtelemetry.dylib osx/universal/shared/libPathplannerLib.dylib",
@@ -79,6 +77,10 @@ def __setup_bzlmodrio_pathplannerlib_cpp_dependencies(mctx):
         url = "https://3015rangerrobotics.github.io/pathplannerlib/repo/com/pathplanner/lib/PathplannerLib-cpp/2027.0.0-alpha-4.1/PathplannerLib-cpp-2027.0.0-alpha-4.1-linuxarm64.zip",
         sha256 = "6ee5420eb1fb844e63f166014706842f0fc4cc595863a6f7efb0bb6db32634de",
         build_file = "@bzlmodrio-pathplannerlib//private/cpp/PathplannerLib-cpp:shared.BUILD.bazel",
+    )
+
+    return mctx.extension_metadata(
+        reproducible = True,
     )
 
 deps = module_extension(

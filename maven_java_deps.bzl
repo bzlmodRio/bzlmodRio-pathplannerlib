@@ -8,6 +8,10 @@ def __setup_bzlmodrio_pathplannerlib_java_dependencies(mctx):
         server_urls = ["https://3015rangerrobotics.github.io/pathplannerlib/repo"],
     )
 
+    return mctx.extension_metadata(
+        reproducible = True,
+    )
+
 setup_bzlmodrio_pathplannerlib_java_dependencies = module_extension(
     __setup_bzlmodrio_pathplannerlib_java_dependencies,
 )
